@@ -9,9 +9,9 @@
     "name": "Nazım Çelenk",
     "alias": "Anoccult"
 }</h1>
-<h3 align="center">ERP Systems & Data Analytics | SQL & Python</h3>
+<h3 align="center">SAP FI & ABAP | SQL & Python</h3>
 
-- ⚙️ Current Focus: **Building stronger skills in SQL, Python, and Data Analytics**
+- ⚙️ Current Focus: **Building stronger skills in SQL, Python, ABAP and SAP FI**
 
 - ✉️ Contact: **nzmcelenk@gmail.com**
 
