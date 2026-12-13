@@ -1,4 +1,4 @@
-![MasterHead](https://i.imgur.com/Ss0DrYK.jpeg)
+![MasterHead](https://i.imgur.com/J5DD6ex.jpeg)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anoccult/Anoccult/output/github-contribution-grid-snake-dark.svg">
